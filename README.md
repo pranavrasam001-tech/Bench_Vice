@@ -1,6 +1,7 @@
 # Mini Bench Vice
 
 A 3D CAD project designed using **Autodesk Fusion 360**. The aim of this project is to create a compact bench vice that can hold objects firmly during small workshop tasks. The design uses a screw mechanism to move the jaw forward and backward, allowing different-sized objects to be held between the jaws.
+Printables :- https://www.printables.com/model/1955734-bench_vice
 
 ## About the Project
 
