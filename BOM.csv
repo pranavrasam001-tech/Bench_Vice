@@ -1,0 +1,16 @@
+﻿Item,Part Name,Qty,Material,Finish / Appearance,Unit Mass (g),Total Mass (g),Unit Volume (mm3),Currency,Unit Price (USD),Total Price (USD),Supplier,Supplier Product Link,Type
+1,Main Base,1,Steel,Light Brown (Satin Paint),883.4,883.4,112530,USD,45.00,45.00,Xometry (CNC machining),https://www.xometry.com/cnc-machining-service/,Machined
+2,Fixed Jaw,1,Steel,Light Brown (Satin Paint),341.5,341.5,43498,USD,38.00,38.00,Xometry (CNC machining),https://www.xometry.com/cnc-machining-service/,Machined
+3,Left Guide Rail,1,Steel,Silver - Satin,37.1,37.1,4723,USD,8.00,8.00,McMaster-Carr (8 mm square bar stock),https://www.mcmaster.com/products/square-bars/,Machined
+4,Right Guide Rail,1,Steel,Silver - Satin,37.1,37.1,4723,USD,8.00,8.00,McMaster-Carr (8 mm square bar stock),https://www.mcmaster.com/products/square-bars/,Machined
+5,Movable Jaw,1,Steel,Paint - Enamel Glossy (Blue),368.3,368.3,46922,USD,40.00,40.00,Xometry (CNC machining),https://www.xometry.com/cnc-machining-service/,Machined
+6,Lead Screw,1,Steel,Chrome,208.6,208.6,26568,USD,35.00,35.00,Xometry (CNC machining),https://www.xometry.com/cnc-machining-service/,Machined
+7,Screw Nut,1,Steel,Steel - Satin,37.2,37.2,4737,USD,18.00,18.00,Xometry (CNC machining),https://www.xometry.com/cnc-machining-service/,Machined
+8,Retaining Collar,1,Steel,Coating - Black Oxide,13.6,13.6,1736,USD,9.00,9.00,McMaster-Carr (14 mm set-screw shaft collar),https://www.mcmaster.com/products/shaft-collars/,Purchased
+9,Retaining Ring,1,Steel,Coating - Black Oxide,2.2,2.2,283,USD,1.50,1.50,McMaster-Carr (12 mm groove retaining ring),https://www.mcmaster.com/products/retaining-rings/,Purchased
+10,Handle Rod,1,Steel,Chrome,39.5,39.5,5027,USD,6.00,6.00,McMaster-Carr (8 mm rod stock),https://www.mcmaster.com/products/rods/,Machined
+11,Handle Knob,2,ABS Plastic,Plastic - Matte (Black),3.3,6.6,3132,USD,4.00,8.00,Xometry (3D printing),https://www.xometry.com/3d-printing-service/,Moulded
+12,Jaw Plate,2,Steel,Steel - Satin,82.5,164.9,10505,USD,14.00,28.00,Xometry (CNC machining),https://www.xometry.com/cnc-machining-service/,Machined
+H1,Countersunk screw M5 x 10 (ISO 10642),4,Steel,,,,,USD,0.30,1.20,McMaster-Carr,https://www.mcmaster.com/products/flat-head-screws/,Purchased
+H2,Set screw M5 x 6 (ISO 4026),1,Steel,,,,,USD,0.25,0.25,McMaster-Carr,https://www.mcmaster.com/products/set-screws/,Purchased
+,TOTAL,19,,,,2139.9,,USD,,245.95,,,
