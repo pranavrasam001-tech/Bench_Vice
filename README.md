@@ -57,8 +57,11 @@ Follow these steps to assemble the Mini Bench Vice:
 
 5. **Install the screw mechanism:** Position the screw nut at the fixed jaw and connect the lead screw to the movable jaw using the retaining arrangement.
 
-6. **Attach the handle:** Insert the handle rod through the lead screw and fit the knobs at both ends.
+7. **Attach the handle:** Insert the handle rod through the lead screw and fit the knobs at both ends.
 
-7. **Check the assembly:** Inspect the alignment of the components and check that the movable jaw can travel along the guide rails.
+8. **Check the assembly:** Inspect the alignment of the components and check that the movable jaw can travel along the guide rails.
 
-8. **Complete the assembly:** Make sure all components are properly positioned and the screw mechanism operates as intended.
+9. **Complete the assembly:** Make sure all components are properly positioned and the screw mechanism operates as intended.
+
+## AI Usage
+I used AI only to correct sentences and grammar in this README and in parts of my journal. All design, modelling and other work was done by me.
